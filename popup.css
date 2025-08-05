@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  width: 300px;
+  padding: 15px;
+  background-color: #f0f2f5;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+}
+h1 {
+  font-size: 1.2em;
+  color: #333;
+}
+#promptInput {
+  height: 100px;
+  margin-bottom: 10px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+#askGeminiBtn {
+  padding: 10px;
+  background-color: #4285f4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+#askGeminiBtn:disabled {
+  background-color: #a0c3ff;
+  cursor: not-allowed;
+}
+#responseArea {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #e8f0fe;
+  border-radius: 4px;
+  min-height: 50px;
+  color: #1a0dab;
+  white-space: pre-wrap; /* Giúp hiển thị đúng định dạng câu trả lời */
+}
